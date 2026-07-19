@@ -38,11 +38,22 @@ export class Fretboard {
   /** @param {boolean} showNotes */
   render(showNotes) {
     this.container.replaceChildren();
-    const wrapper = document.createElement("div");
-    wrapper.className = "fretboard-scroll";
-    wrapper.tabIndex = 0;
-    wrapper.setAttribute("role", "region");
-    wrapper.setAttribute("aria-label", "Interactive guitar fretboard. Scroll horizontally for more frets.");
+    const shell = document.createElement("div");
+    shell.className = "fretboard-shell";
+    const toolbar = document.createElement("div");
+    toolbar.className = "fretboard-toolbar";
+    const orientation = document.createElement("span");
+    orientation.textContent = "Player view · high e on top";
+    const scrollHint = document.createElement("span");
+    scrollHint.className = "scroll-hint";
+    scrollHint.textContent = "Scroll to explore →";
+    toolbar.append(orientation, scrollHint);
+
+    const viewport = document.createElement("div");
+    viewport.className = "fretboard-scroll";
+    viewport.tabIndex = 0;
+    viewport.setAttribute("role", "region");
+    viewport.setAttribute("aria-label", "Interactive guitar fretboard. Scroll horizontally for more frets.");
 
     const board = document.createElement("div");
     board.className = "fretboard";
@@ -57,7 +68,8 @@ export class Fretboard {
 
       frets.forEach(({ fret, pitchClass }) => {
         const fretElement = document.createElement("div");
-        fretElement.className = "fret";
+        fretElement.className = `fret${fret === 0 ? " open-fret" : ""}`;
+        fretElement.style.setProperty("--string-weight", `${1 + stringIndex * 0.34}px`);
         const button = document.createElement("button");
         button.type = "button";
         button.className = "fret-button";
@@ -81,11 +93,13 @@ export class Fretboard {
     numbers.append(document.createElement("div"));
     for (let fret = 0; fret <= this.fretCount; fret += 1) {
       const number = document.createElement("div");
+      number.className = fret === 12 ? "double-marker" : [3, 5, 7, 9].includes(fret) ? "single-marker" : "";
       number.textContent = fret === 0 ? "open" : String(fret);
       numbers.append(number);
     }
-    wrapper.append(board, numbers);
-    this.container.append(wrapper);
+    viewport.append(board, numbers);
+    shell.append(toolbar, viewport);
+    this.container.append(shell);
   }
 
   /** @param {FretboardCell} cell @param {CellState} state @param {string} [label] */

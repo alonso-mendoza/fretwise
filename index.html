@@ -11,102 +11,118 @@
     <div class="app">
       <aside class="sidebar">
         <a class="brand" href="#home" data-page-link="home" aria-label="Fretwise overview">
-          <span class="logo" aria-hidden="true">F</span>
-          <span><strong>Fretwise</strong><small>Learn, then train</small></span>
+          <span class="logo" aria-hidden="true"><span>F</span></span>
+          <span><strong>Fretwise</strong><small>Practice studio</small></span>
         </a>
         <nav aria-label="Main navigation">
-          <button class="nav-link active" type="button" data-page-link="home">Overview</button>
-          <span class="nav-section">Fretboard</span>
-          <button class="nav-link" type="button" data-page-link="fl">Learn</button>
-          <button class="nav-link" type="button" data-page-link="ft">Train</button>
-          <span class="nav-section">Intervals</span>
-          <button class="nav-link" type="button" data-page-link="il">Learn</button>
-          <button class="nav-link" type="button" data-page-link="it">Train</button>
-          <span class="nav-section">Scales</span>
-          <button class="nav-link" type="button" data-page-link="sl">Learn</button>
-          <button class="nav-link" type="button" data-page-link="st">Train</button>
-          <span class="nav-section">Chords</span>
-          <button class="nav-link" type="button" data-page-link="cl">Learn</button>
-          <button class="nav-link" type="button" data-page-link="ct">Train</button>
-          <span class="nav-section">Rhythm</span>
-          <button class="nav-link" type="button" data-page-link="rh">Lab</button>
+          <button class="nav-link nav-overview active" type="button" data-page-link="home"><span class="nav-icon" aria-hidden="true">⌂</span><span>Overview</span></button>
+          <span class="nav-section"><span aria-hidden="true">01</span> Fretboard</span>
+          <button class="nav-link" type="button" data-page-link="fl"><span class="nav-mode">Learn</span><span class="mobile-nav-label">Fretboard Learn</span></button>
+          <button class="nav-link" type="button" data-page-link="ft"><span class="nav-mode">Train</span><span class="mobile-nav-label">Fretboard Train</span></button>
+          <span class="nav-section"><span aria-hidden="true">02</span> Intervals</span>
+          <button class="nav-link" type="button" data-page-link="il"><span class="nav-mode">Learn</span><span class="mobile-nav-label">Intervals Learn</span></button>
+          <button class="nav-link" type="button" data-page-link="it"><span class="nav-mode">Train</span><span class="mobile-nav-label">Intervals Train</span></button>
+          <span class="nav-section"><span aria-hidden="true">03</span> Scales</span>
+          <button class="nav-link" type="button" data-page-link="sl"><span class="nav-mode">Learn</span><span class="mobile-nav-label">Scales Learn</span></button>
+          <button class="nav-link" type="button" data-page-link="st"><span class="nav-mode">Train</span><span class="mobile-nav-label">Scales Train</span></button>
+          <span class="nav-section"><span aria-hidden="true">04</span> Chords</span>
+          <button class="nav-link" type="button" data-page-link="cl"><span class="nav-mode">Learn</span><span class="mobile-nav-label">Chords Learn</span></button>
+          <button class="nav-link" type="button" data-page-link="ct"><span class="nav-mode">Train</span><span class="mobile-nav-label">Chords Train</span></button>
+          <span class="nav-section"><span aria-hidden="true">05</span> Rhythm</span>
+          <button class="nav-link" type="button" data-page-link="rh"><span class="nav-mode">Lab</span><span class="mobile-nav-label">Rhythm Lab</span></button>
         </nav>
+        <div class="sidebar-note"><span class="status-dot" aria-hidden="true"></span><span>Learn the idea.<br>Find it on the neck.</span></div>
       </aside>
 
       <main id="main-content" tabindex="-1">
         <section id="home" class="page active" aria-labelledby="home-title">
-          <div class="hero">
-            <div class="card">
-              <span class="pill">LEARN → RECALL → APPLY</span>
-              <h1 id="home-title">A fretboard-first learning system</h1>
-              <p class="lead">Every topic has a learner and trainer mode. The high e string is at the top, matching the view while holding the guitar.</p>
+          <div class="home-hero">
+            <div class="hero-copy">
+              <span class="eyebrow">A fretboard-first practice studio</span>
+              <h1 id="home-title">See the theory.<br><em>Own the neck.</em></h1>
+              <p class="lead">Build practical music knowledge through focused lessons, immediate feedback, and the same fretboard you hold in your hands.</p>
+              <div class="hero-actions"><button class="primary" type="button" data-page-link="fl">Start with the fretboard <span aria-hidden="true">→</span></button><button class="text-button" type="button" data-page-link="ft">Jump into practice</button></div>
+              <div class="hero-proof" aria-label="Fretwise learning approach"><span><strong>12</strong> pitch classes</span><span><strong>5</strong> learning areas</span><span><strong>∞</strong> neck connections</span></div>
             </div>
-            <div class="card">
-              <h2>Suggested order</h2>
-              <div class="formula">1. Fretboard notes<br>2. Intervals<br>3. Scales<br>4. Chords<br>5. Rhythm</div>
+            <div class="hero-instrument" aria-hidden="true">
+              <div class="hero-headstock"><span></span><span></span><span></span></div>
+              <div class="hero-neck">
+                <span class="hero-string"></span><span class="hero-string"></span><span class="hero-string"></span>
+                <span class="hero-string"></span><span class="hero-string"></span><span class="hero-string"></span>
+                <i class="hero-note note-one">C</i><i class="hero-note note-two">E</i><i class="hero-note note-three">G</i>
+              </div>
+              <div class="hero-caption"><span>Root</span><span>Major third</span><span>Perfect fifth</span></div>
             </div>
           </div>
-          <div class="grid-3">
-            <div class="card"><h2>Map the neck</h2><p class="lead">Reveal notes, then reproduce them from memory.</p><button class="primary" type="button" data-page-link="fl">Start</button></div>
-            <div class="card"><h2>Think in distances</h2><p class="lead">Intervals explain melody, scales and harmony.</p><button class="secondary" type="button" data-page-link="il">Intervals</button></div>
-            <div class="card"><h2>Build structures</h2><p class="lead">Construct scales and chords from formulas.</p><button class="secondary" type="button" data-page-link="sl">Scales</button></div>
+          <div class="section-heading"><div><span class="eyebrow">Your learning path</span><h2>One idea leads to the next</h2></div><p>Explore freely, or follow the path from note names to rhythm.</p></div>
+          <div class="learning-path">
+            <button class="path-card" type="button" data-page-link="fl"><span class="path-number">01</span><span class="path-icon fret-icon" aria-hidden="true"></span><strong>Map the neck</strong><small>Learn where every note lives.</small><span class="path-link">Fretboard <span aria-hidden="true">→</span></span></button>
+            <button class="path-card" type="button" data-page-link="il"><span class="path-number">02</span><span class="path-icon interval-icon" aria-hidden="true"></span><strong>Think in distances</strong><small>Hear and see relationships.</small><span class="path-link">Intervals <span aria-hidden="true">→</span></span></button>
+            <button class="path-card" type="button" data-page-link="sl"><span class="path-number">03</span><span class="path-icon scale-icon" aria-hidden="true"></span><strong>Connect the notes</strong><small>Build scales from formulas.</small><span class="path-link">Scales <span aria-hidden="true">→</span></span></button>
+            <button class="path-card" type="button" data-page-link="cl"><span class="path-number">04</span><span class="path-icon chord-icon" aria-hidden="true"></span><strong>Build harmony</strong><small>Turn intervals into chords.</small><span class="path-link">Chords <span aria-hidden="true">→</span></span></button>
+            <button class="path-card" type="button" data-page-link="rh"><span class="path-number">05</span><span class="path-icon rhythm-icon" aria-hidden="true"></span><strong>Make it move</strong><small>Practice pulse and patterns.</small><span class="path-link">Rhythm <span aria-hidden="true">→</span></span></button>
           </div>
         </section>
 
         <section id="fl" class="page" aria-labelledby="fl-title" hidden>
-          <div class="card"><span class="pill">FRETBOARD LEARNER</span><h1 id="fl-title">See or reveal notes</h1>
+          <div class="card workspace workspace-learn"><span class="pill"><span aria-hidden="true">◉</span> FRETBOARD · LEARN</span><h1 id="fl-title">See or reveal notes</h1>
             <div class="controls"><button id="show-all" class="primary" type="button">Show all</button><button id="hide-all" class="secondary" type="button">Hide all</button><button id="show-naturals" class="secondary" type="button">Natural notes</button></div>
             <p class="lead">In hidden mode, select any fret to reveal or hide its note.</p><div id="fretboard-learn"></div>
           </div>
         </section>
 
         <section id="ft" class="page" aria-labelledby="ft-title" hidden>
-          <div class="card"><span class="pill">FRETBOARD TRAINER</span><h1 id="ft-title">Assign notes to frets</h1>
+          <div class="card workspace workspace-train"><span class="pill"><span aria-hidden="true">◆</span> FRETBOARD · TRAIN</span><h1 id="ft-title">Assign notes to frets</h1>
             <p class="lead">Choose a note, then select any number of frets. Every placement is checked immediately.</p>
             <div class="panel"><h2>Choose note</h2><div id="note-panel" class="button-grid"></div><div class="controls"><button id="fretboard-reset" class="danger" type="button">Reset</button></div><div id="fretboard-status" class="status" aria-live="polite">Select a note, then choose a fret.</div></div>
+            <div class="state-legend" aria-label="Fretboard state legend"><span><i class="legend-dot selected"></i>Selected</span><span><i class="legend-dot correct"></i>Correct</span><span><i class="legend-dot wrong"></i>Try again</span></div>
             <div id="fretboard-train"></div>
           </div>
         </section>
 
         <section id="il" class="page" aria-labelledby="il-title" hidden>
-          <div class="card"><span class="pill">INTERVAL LEARNER</span><h1 id="il-title">See intervals from any note</h1>
+          <div class="card workspace workspace-learn"><span class="pill"><span aria-hidden="true">◉</span> INTERVALS · LEARN</span><h1 id="il-title">See intervals from any note</h1>
             <p class="lead">Select a starting note, then choose an interval. All matching pitch locations are highlighted.</p>
             <div class="panel"><h2>Intervals</h2><div id="interval-panel" class="button-grid wide"></div><div id="interval-status" class="status" aria-live="polite">Choose a starting note.</div><div id="interval-detail" class="formula spaced">Select an interval to see what it sounds like, how many semitones it spans, and where it is commonly used.</div></div>
+            <div class="state-legend" aria-label="Interval state legend"><span><i class="legend-dot root"></i>Starting note</span><span><i class="legend-dot scale"></i>Target note</span></div>
             <div id="interval-learn"></div>
           </div>
         </section>
 
         <section id="it" class="page" aria-labelledby="it-title" hidden>
-          <div class="card"><span class="pill">INTERVAL TRAINER</span><h1 id="it-title">Find the target note</h1><p id="interval-question" class="lead"></p>
+          <div class="card workspace workspace-train"><span class="pill"><span aria-hidden="true">◆</span> INTERVALS · TRAIN</span><h1 id="it-title">Find the target note</h1><p id="interval-question" class="lead challenge-prompt"></p>
             <div class="panel"><div class="controls"><button id="interval-new" class="primary" type="button">New question</button><button id="interval-retry" class="secondary" type="button">Try again</button></div><div id="interval-trainer-status" class="status" aria-live="polite">Choose the correct note.</div></div>
+            <div class="state-legend" aria-label="Fretboard state legend"><span><i class="legend-dot correct"></i>Correct</span><span><i class="legend-dot wrong"></i>Try again</span></div>
             <div id="interval-train"></div>
           </div>
         </section>
 
         <section id="sl" class="page" aria-labelledby="sl-title" hidden>
-          <div class="card"><span class="pill">SCALE LEARNER</span><h1 id="sl-title">Build and hear scales</h1>
+          <div class="card workspace workspace-learn"><span class="pill"><span aria-hidden="true">◉</span> SCALES · LEARN</span><h1 id="sl-title">Build and hear scales</h1>
             <div class="controls"><label>Root <select id="scale-root"></select></label><label>Scale <select id="scale-type"></select></label><button id="scale-play" class="primary" type="button">Play</button></div>
             <div id="scale-formula" class="formula"></div><div id="scale-learn" class="board-spaced"></div>
           </div>
         </section>
 
         <section id="st" class="page" aria-labelledby="st-title" hidden>
-          <div class="card"><span class="pill">SCALE TRAINER</span><h1 id="st-title">Play the scale in order</h1><p id="scale-question" class="lead"></p>
+          <div class="card workspace workspace-train"><span class="pill"><span aria-hidden="true">◆</span> SCALES · TRAIN</span><h1 id="st-title">Play the scale in order</h1><p id="scale-question" class="lead challenge-prompt"></p>
             <div class="panel"><div id="scale-sequence" class="sequence" aria-label="Scale progress"></div><div class="controls"><button id="scale-new" class="primary" type="button">New scale</button><button id="scale-retry" class="secondary" type="button">Try again</button></div><div id="scale-status" class="status" aria-live="polite">Select the root first.</div></div>
+            <div class="state-legend" aria-label="Scale state legend"><span><i class="legend-dot root"></i>Root</span><span><i class="legend-dot correct"></i>Scale tone</span><span><i class="legend-dot wrong"></i>Try again</span></div>
             <div id="scale-train"></div>
           </div>
         </section>
 
         <section id="cl" class="page" aria-labelledby="cl-title" hidden>
-          <div class="card"><span class="pill">CHORD LEARNER</span><h1 id="cl-title">Build chords from formulas</h1>
+          <div class="card workspace workspace-learn"><span class="pill"><span aria-hidden="true">◉</span> CHORDS · LEARN</span><h1 id="cl-title">Build chords from formulas</h1>
             <div class="controls"><label>Root <select id="chord-root"></select></label><label>Quality <select id="chord-type"></select></label><button id="chord-play" class="primary" type="button">Play</button></div>
             <div id="chord-formula" class="formula"></div><div id="chord-learn" class="board-spaced"></div>
           </div>
         </section>
 
         <section id="ct" class="page" aria-labelledby="ct-title" hidden>
-          <div class="card"><span class="pill">CHORD TRAINER</span><h1 id="ct-title">Select every chord tone</h1><p id="chord-question" class="lead"></p>
+          <div class="card workspace workspace-train"><span class="pill"><span aria-hidden="true">◆</span> CHORDS · TRAIN</span><h1 id="ct-title">Select every chord tone</h1><p id="chord-question" class="lead challenge-prompt"></p>
             <div class="panel"><div class="controls"><button id="chord-new" class="primary" type="button">New chord</button><button id="chord-check" class="secondary" type="button">Check</button><button id="chord-reset" class="danger" type="button">Reset</button></div><div id="chord-status" class="status" aria-live="polite">Select one fret for each distinct chord tone.</div></div>
+            <div class="state-legend" aria-label="Chord state legend"><span><i class="legend-dot selected"></i>Selected</span><span><i class="legend-dot correct"></i>Chord tone</span><span><i class="legend-dot wrong"></i>Not in chord</span></div>
             <div id="chord-train"></div>
           </div>
         </section>
@@ -114,8 +130,8 @@
         <section id="rh" class="page" aria-labelledby="rh-title" hidden>
           <h1 id="rh-title" class="visually-hidden">Rhythm lab</h1>
           <div class="grid-2">
-            <div class="card"><span class="pill">METRONOME</span><h2>Steady pulse</h2><div id="beat-light" class="beat-light" aria-hidden="true"></div><div class="bpm-display"><output id="bpm-value" for="bpm">80</output> BPM</div><label class="range-label" for="bpm">Tempo</label><input id="bpm" type="range" min="40" max="180" value="80"><div class="controls centered"><button id="metronome-toggle" class="primary" type="button">Start</button></div><div id="metronome-status" class="visually-hidden" aria-live="polite">Metronome stopped.</div></div>
-            <div class="card"><span class="pill">RHYTHM BUILDER</span><h2>Eighth-note pattern</h2><p class="lead">Toggle beats and hear the pattern loop.</p><div id="rhythm-grid" class="rhythm-grid"></div><div class="controls"><button id="pattern-toggle" class="primary" type="button">Play pattern</button><button id="pattern-clear" class="secondary" type="button">Clear</button></div><div class="formula">Count: 1 &amp; 2 &amp; 3 &amp; 4 &amp;</div><div id="pattern-status" class="visually-hidden" aria-live="polite">Pattern stopped.</div></div>
+            <div class="card studio-card"><span class="pill"><span aria-hidden="true">●</span> METRONOME</span><h2>Steady pulse</h2><p class="lead">Set a comfortable tempo and make every beat feel even.</p><div id="beat-light" class="beat-light" aria-hidden="true"></div><div class="bpm-display"><output id="bpm-value" for="bpm">80</output> <small>BPM</small></div><label class="range-label" for="bpm">Tempo</label><input id="bpm" type="range" min="40" max="180" value="80"><div class="tempo-range" aria-hidden="true"><span>40</span><span>180</span></div><div class="controls centered"><button id="metronome-toggle" class="primary" type="button">Start</button></div><div id="metronome-status" class="visually-hidden" aria-live="polite">Metronome stopped.</div></div>
+            <div class="card studio-card"><span class="pill"><span aria-hidden="true">◆</span> RHYTHM BUILDER</span><h2>Eighth-note pattern</h2><p class="lead">Toggle beats and hear the pattern loop.</p><div id="rhythm-grid" class="rhythm-grid"></div><div class="controls"><button id="pattern-toggle" class="primary" type="button">Play pattern</button><button id="pattern-clear" class="secondary" type="button">Clear</button></div><div class="formula rhythm-count"><span>Count it aloud</span><strong>1 &amp; 2 &amp; 3 &amp; 4 &amp;</strong></div><div id="pattern-status" class="visually-hidden" aria-live="polite">Pattern stopped.</div></div>
           </div>
         </section>
       </main>
