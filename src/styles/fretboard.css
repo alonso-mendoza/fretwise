@@ -1,0 +1,118 @@
+.fretboard-scroll {
+  overflow-x: auto;
+  padding: 4px 2px 10px;
+}
+
+.fretboard,
+.fret-numbers {
+  min-width: 860px;
+  display: grid;
+  grid-template-columns: 48px repeat(var(--fret-columns), minmax(52px, 1fr));
+}
+
+.fretboard {
+  overflow: hidden;
+  border: 1px solid #675a49;
+  border-radius: 12px;
+  background: #382b20;
+}
+
+.string-label,
+.fret {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 52px;
+  border-right: 1px solid #ffffff26;
+  border-bottom: 1px solid #ffffff22;
+}
+
+.string-label {
+  background: #171c24;
+  color: var(--muted);
+  font-weight: 900;
+}
+
+.fret::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: #d2d5dbbb;
+}
+
+.fret-button {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 900;
+  transition: transform 0.15s ease;
+}
+
+.fret-button:hover {
+  transform: scale(1.08);
+}
+
+.fret-button.empty,
+.fret-button.inactive {
+  border-color: #ffffff1f;
+  background: #29324066;
+  color: transparent;
+}
+
+.fret-button.show,
+.fret-button.selected {
+  background: #dce6f6;
+  color: #111827;
+}
+
+.fret-button.selected {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 2px #071326;
+}
+
+.fret-button.root {
+  background: var(--yellow);
+  color: #251d07;
+}
+
+.fret-button.scale,
+.fret-button.correct {
+  background: var(--accent);
+  color: #071a13;
+}
+
+.fret-button.chord {
+  background: var(--blue);
+  color: #071326;
+}
+
+.fret-button.correct {
+  border-color: #dcfff0;
+}
+
+.fret-button.wrong {
+  border-color: #ffd9d9;
+  background: var(--red);
+  color: #2d0808;
+}
+
+.fret-numbers {
+  color: var(--muted);
+  font-size: 11px;
+  text-align: center;
+}
+
+.fret-numbers > div {
+  padding-top: 7px;
+}
